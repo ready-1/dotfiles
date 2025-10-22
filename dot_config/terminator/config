@@ -1,0 +1,8 @@
+# ~/.config/terminator/config
+# Purpose: Configure Terminator with Fira Code.
+[global_config]
+  enabled_plugins = TerminalShot
+[profiles]
+  [[default]]
+    font = Fira Code 12
+    use_system_font = False
