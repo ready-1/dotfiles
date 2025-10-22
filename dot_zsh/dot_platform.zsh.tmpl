@@ -1,0 +1,9 @@
+# ~/.zsh/platform.zsh template
+# Purpose: OS-specific settings.
+{{ if eq .chezmoi.os "darwin" }}
+export PATH="/usr/local/bin:$PATH"
+alias ls="ls -G"
+{{ else }}
+export PATH="/usr/bin:$PATH"
+alias ls="ls --color=auto"
+{{ end }}
