@@ -25,11 +25,11 @@ ZSH_THEME="powerlevel10k/powerlevel10k"
 source $ZSH/oh-my-zsh.sh
 plugins=(git zsh-autosuggestions zsh-syntax-highlighting)
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
-source "$HOME/.zsh/env.zsh"
-source "$HOME/.zsh/exports.zsh"
-source "$HOME/.zsh/aliases.zsh"
-source "$HOME/.zsh/functions.zsh"
-source "$HOME/.zsh/platform.zsh"
+source "$HOME/.zsh/.env.zsh"
+source "$HOME/.zsh/.exports.zsh"
+source "$HOME/.zsh/.aliases.zsh"
+source "$HOME/.zsh/.functions.zsh"
+source "$HOME/.zsh/.platform.zsh"
 export HISTFILE="$HOME/.zsh_history"
 export HISTSIZE=10000
 export SAVEHIST=10000
